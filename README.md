@@ -4,6 +4,10 @@ Six notification switches in the DeepSeek Harness settings window. The section u
 
 [English](README.md) | [中文](README.zh.md)
 
+## Requirements
+
+DeepSeek Harness 0.3.0-rc.1 or newer. The plugin registers its two routes through the WebServer route `auth` policy and no longer calls the removed `connection.requestRejection`.
+
 ## Install
 
 Install the bundle from this repository:

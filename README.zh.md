@@ -4,6 +4,10 @@
 
 [English](README.md) | 中文
 
+## 环境要求
+
+DeepSeek Harness 0.3.0-rc.1 或更新版本。插件通过 WebServer 路由的 `auth` 策略注册两条接口，不再调用已被移除的 `connection.requestRejection`。
+
 ## 安装
 
 从本仓库安装该插件：
